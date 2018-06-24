@@ -1,7 +1,7 @@
 **Who're the victims of ADHD?**
 ![](https://img.webmd.com/dtmcms/live/webmd/consumer_assets/site_images/article_thumbnails/video/your_brain_with_adhd_video/493x335_your_brain_with_adhd_video.jpg)
 
-Kids (boys in particular) as well as teens are actually likely the most common sufferers. [https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd/index.shtml](Attention Deficit Hyperactivity Disorder) (ADHD) is actually a typical psychological disorder characterized by hyperactive/impulsive actions as well as difficulties paying attention.
+Kids (boys in particular) as well as teens are actually likely the most common sufferers. [https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd/index.html](Attention Deficit Hyperactivity Disorder) (ADHD) is actually a typical psychological disorder characterized by hyperactive/impulsive actions as well as difficulties paying attention.
 
 **Symptoms of ADHD:**
 
